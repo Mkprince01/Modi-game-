@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overscroll-behavior: none;
+    overflow: hidden;
+  }
+
+  body {
+    font-family: 'Outfit', sans-serif;
+    user-select: none;
+    -webkit-user-select: none;
+    -webkit-touch-callout: none;
+    -webkit-tap-highlight-color: transparent;
+    background-color: #0c0f17;
+    color: #ffffff;
+  }
+}
+
+.font-game {
+  font-family: 'Rajdhani', 'Outfit', sans-serif;
+}
+
+.touch-game-area {
+  touch-action: none;
+}

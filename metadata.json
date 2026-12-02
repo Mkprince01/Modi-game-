@@ -1,0 +1,6 @@
+{
+  "name": "Subway Safar: Modi Run",
+  "description": "An action-packed 3D endless runner where Modi ji runs through Indian metro railway tracks with Rahul Gandhi ji in hot pursuit! Dodge Vande Bharat trains, collect chai and coins, use hoverboards and jetpacks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
